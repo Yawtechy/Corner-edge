@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f3d2e">
+<title>Corner Edge: home favourites, first-half corners</title>
+<meta name="claude:search" content="A phone app that lists football home favourites priced 1.40 or shorter with the model chance they win the first-half corner count. Tabs for upcoming picks with A/B/C tiers, a track record log, a calculator to rate any match, and an explanation of the model. Dark green header, white cards with coloured tier badges.">
+<style>
+:root{--bg:#f4f6f3;--card:#fff;--ink:#14201b;--mute:#5d6b64;--line:#e1e7e3;--brand:#0f3d2e;--accent:#1f8a5b;
+--A:#127a4a;--B:#2f6fb3;--C:#b7791f;--no:#8a958f;--bad:#b3261e;--radius:14px}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1411;--card:#16201b;--ink:#e8eee9;--mute:#9aa8a1;--line:#24302a;--brand:#0b2a20}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif}
+header{background:var(--brand);color:#fff;padding:calc(16px + env(safe-area-inset-top)) 16px 0;position:sticky;top:0;z-index:5}
+header h1{margin:0;font-size:19px;letter-spacing:.2px}header .sub{font-size:12.5px;opacity:.8;margin-top:2px}
+nav{display:flex;gap:4px;margin-top:12px;overflow-x:auto}
+nav button{flex:1;background:none;border:0;color:#fff;opacity:.7;padding:10px 6px 12px;font:600 14px inherit;border-bottom:3px solid transparent;white-space:nowrap;cursor:pointer}
+nav button.on{opacity:1;border-color:#7fe0b0}
+main{max-width:720px;margin:0 auto;padding:14px 12px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin-bottom:10px}
+.day{font:700 13px inherit;color:var(--mute);text-transform:uppercase;letter-spacing:.6px;margin:18px 4px 8px}
+.row{display:flex;align-items:center;gap:10px}.grow{flex:1;min-width:0}
+.teams{font-weight:650;font-size:15.5px}.meta{color:var(--mute);font-size:12.5px}
+.tier{min-width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font:800 17px inherit;color:#fff}
+.tA{background:var(--A)}.tB{background:var(--B)}.tC{background:var(--C)}.tN{background:var(--no)}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px}
+.num{background:var(--bg);border-radius:10px;padding:7px 6px;text-align:center}
+.num b{display:block;font-size:16px}.num span{font-size:11px;color:var(--mute)}
+.dim{opacity:.55}.warn{color:var(--C);font-size:12px;margin-top:6px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 6px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font:600 13px inherit;color:var(--ink);cursor:pointer}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.empty{text-align:center;color:var(--mute);padding:30px 10px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{padding:7px 4px;text-align:left;border-bottom:1px solid var(--line)}
+th{color:var(--mute);font-weight:600;font-size:12px}td.r,th.r{text-align:right}
+.res{font-weight:700}.won{color:var(--A)}.lost{color:var(--bad)}.tie{color:var(--C)}
+input,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit}
+label{font-size:12.5px;color:var(--mute);display:block;margin:10px 0 4px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.btn{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:11px 14px;font:700 14px inherit;cursor:pointer;width:100%;margin-top:12px}
+.btn.ghost{background:none;color:var(--accent);border:1px solid var(--accent)}
+.fh{display:flex;gap:4px;align-items:center}.fh input{width:46px;padding:6px;text-align:center}
+.small{font-size:12.5px;color:var(--mute)}h2{font-size:16px;margin:4px 0 8px}p{margin:6px 0}
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Corner Edge</h1>
+  <div class="sub" id="sub">Home favourites to win first-half corners</div>
+  <nav>
+    <button data-t="picks" class="on">Picks</button>
+    <button data-t="record">Track record</button>
+    <button data-t="check">Check a match</button>
+    <button data-t="about">How it works</button>
+  </nav>
+</header>
+<main>
+  <section id="picks"></section>
+  <section id="record" hidden></section>
+  <section id="check" hidden></section>
+  <section id="about" hidden></section>
+</main>
+<script>
+const S = {picks:null, history:[], model:null, ratings:null, filter:'bets', manual:{}};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const sg = x => x == null ? '–' : (x > 0 ? '+' : '') + Number(x).toFixed(1);
+const pct = x => x == null ? '–' : Math.round(x*100) + '%';
+const store = {
+  get(k, d){ try { return JSON.parse(localStorage.getItem(k)) ?? d } catch(e){ return d } },
+  set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)) } catch(e){} }
+};
+const day = s => new Date(s + 'T12:00:00').toLocaleDateString(undefined, {weekday:'long', day:'numeric', month:'short'});
+async function load(name){
+  const emb = (window.__EMBED__ || {})[name];
+  try { const r = await fetch('data/' + name + '.json', {cache:'no-store'}); if (r.ok) return await r.json(); } catch(e){}
+  return emb ?? null;
+}
+
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('nav button').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('main section').forEach(s => s.hidden = s.id !== b.dataset.t);
+  if (b.dataset.t === 'check') renderCheck();
+  window.scrollTo(0,0);
+});
+
+function tierBox(t){ return `<div class="tier t${t === '-' ? 'N' : t}">${t === '-' ? '–' : t}</div>` }
+
+function renderPicks(){
+  const el = $('#picks'), P = S.picks;
+  if (!P){ el.innerHTML = '<div class="empty">No data yet. The daily job has not run.</div>'; return; }
+  const m = P.meta;
+  $('#sub').textContent = `Updated ${m.generated} · results to ${m.latest_result}`;
+  const f = S.filter;
+  let rows = P.picks.filter(p => f === 'all' ? true : f === 'bets' ? p.tier !== '-' : f === p.tier);
+  let h = `<div class="chips">${[['bets','Bets (A–C)'],['A','A only'],['B','B'],['C','C'],['all','All incl. rejected']]
+    .map(([k,l]) => `<button class="chip ${f===k?'on':''}" data-f="${k}">${l}</button>`).join('')}</div>`;
+  h += `<p class="small">First-half chance = full-time model × ${m.fh_factor} ${m.fh_results_used ? `(calibrated on ${m.fh_results_used} real first halves)` : '(default until real first-half results arrive)'}. Only bet above the "min 1H odds".</p>`;
+  if (!rows.length) h += `<div class="empty">No matches fit this filter in the next few days.</div>`;
+  let last = '';
+  for (const p of rows){
+    if (p.date !== last){ h += `<div class="day">${day(p.date)}</div>`; last = p.date; }
+    const rej = p.tier === '-';
+    h += `<div class="card ${rej?'dim':''}">
+      <div class="row">${tierBox(p.tier)}
+        <div class="grow"><div class="teams">${esc(p.home)} v ${esc(p.away)}</div>
+        <div class="meta">${esc(p.league)}${p.time ? ' · ' + esc(p.time) + ' UK' : ''} · odds ${p.odds.join(' / ')}</div></div></div>
+      <div class="nums">
+        <div class="num"><b>${pct(p.p_ft)}</b><span>full-time</span></div>
+        <div class="num"><b>${pct(p.p_1h)}</b><span>1st half est.</span></div>
+        <div class="num"><b>${p.fair_1h.toFixed(2)}</b><span>min 1H odds</span></div>
+        <div class="num"><b>${sg(p.home_form)} / ${sg(p.away_form)}</b><span>corner form</span></div>
+      </div>
+      ${p.near_miss ? '<div class="warn">Home odds above 1.40: shown for reference only.</div>' : rej ? '<div class="warn">Below the 80% cut-off: the model rejects this one.</div>' : ''}
+      ${!p.history_ok ? '<div class="warn">Thin history for one of the teams: treat with caution.</div>' : ''}
+    </div>`;
+  }
+  el.innerHTML = h;
+  el.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { S.filter = b.dataset.f; renderPicks(); });
+}
+
+function outcome(hc, ac){ return hc > ac ? 'won' : hc === ac ? 'tie' : 'lost' }
+function renderRecord(){
+  const el = $('#record');
+  const rows = S.history.map(x => {
+    const man = S.manual[x.key];
+    const fh = x.fh || (man && man.length === 2 ? man : null);
+    return {...x, fhv: fh, fhSrc: x.fh ? 'auto' : man ? 'you' : null};
+  });
+  const settled = rows.filter(r => r.ft || r.fhv);
+  const by = t => settled.filter(r => t === 'all' || r.tier === t);
+  const line = t => { const s = by(t), ft = s.filter(r => r.ft), fh = s.filter(r => r.fhv);
+    const w = (a, f) => a.filter(r => outcome(...f(r)) === 'won').length;
+    return `<tr><td>${t === 'all' ? 'All' : 'Tier ' + t}</td><td class="r">${ft.length ? w(ft, r => r.ft) + '/' + ft.length : '–'}</td>
+      <td class="r">${fh.length ? w(fh, r => r.fhv) + '/' + fh.length + ' (' + pct(w(fh, r => r.fhv)/fh.length) + ')' : '–'}</td>
+      <td class="r">${fh.length ? pct(fh.reduce((a,r)=>a+r.p_1h,0)/fh.length) : '–'}</td></tr>`; };
+  let h = `<div class="card"><h2>Results so far</h2>
+    <table><tr><th>Group</th><th class="r">Full-time won</th><th class="r">1st half won</th><th class="r">Model said</th></tr>
+    ${['A','B','C','all'].map(line).join('')}</table>
+    <p class="small">A first-half tie counts as not won. First-half results fill in automatically if a TotalCorner key is set; otherwise type them in below.</p>
+    <button class="btn ghost" id="exp">Download log as CSV</button><button class="btn ghost" id="cpy">Copy log</button><p class="small" id="cpyMsg"></p></div>`;
+  if (!rows.length) h += '<div class="empty">Picks appear here from the first daily run onwards.</div>';
+  for (const r of rows){
+    const ft = r.ft ? `<span class="res ${outcome(...r.ft)}">${r.ft[0]}-${r.ft[1]}</span>` : '<span class="small">pending</span>';
+    h += `<div class="card"><div class="row">${tierBox(r.tier)}<div class="grow">
+      <div class="teams">${esc(r.home)} v ${esc(r.away)}</div>
+      <div class="meta">${esc(r.date)} · ${esc(r.league)} · ${pct(r.p_1h)} 1H · odds ${r.odds[0]}</div></div></div>
+      <div class="row" style="margin-top:8px;justify-content:space-between">
+        <div class="small">Full-time corners: ${ft}${r.score ? ' · score ' + esc(r.score) : ''}</div>
+        <div class="fh"><span class="small">1H</span>
+          <input inputmode="numeric" data-k="${esc(r.key)}" data-i="0" value="${r.fhv ? r.fhv[0] : ''}" ${r.fhSrc==='auto'?'disabled':''} aria-label="home first-half corners">
+          <span>-</span>
+          <input inputmode="numeric" data-k="${esc(r.key)}" data-i="1" value="${r.fhv ? r.fhv[1] : ''}" ${r.fhSrc==='auto'?'disabled':''} aria-label="away first-half corners">
+          ${r.fhv ? `<span class="res ${outcome(...r.fhv)}">${outcome(...r.fhv)}</span>` : ''}</div></div></div>`;
+  }
+  el.innerHTML = h;
+  el.querySelectorAll('input[data-k]').forEach(i => i.onchange = () => {
+    const k = i.dataset.k, cur = S.manual[k] || ['', ''];
+    cur[+i.dataset.i] = i.value === '' ? '' : Math.max(0, parseInt(i.value, 10) || 0);
+    if (cur[0] === '' && cur[1] === '') delete S.manual[k]; else S.manual[k] = cur;
+    if (S.manual[k] && (cur[0] === '' || cur[1] === '')) { store.set('manualFH', S.manual); return; }
+    store.set('manualFH', S.manual); renderRecord();
+  });
+  $('#exp').onclick = () => {
+    const head = 'date,league,home,away,tier,home_odds,p_fulltime,p_firsthalf,ft_home,ft_away,fh_home,fh_away,fh_source';
+    const lines = rows.map(r => [r.date, r.league, r.home, r.away, r.tier, r.odds[0], r.p_ft, r.p_1h,
+      r.ft?.[0] ?? '', r.ft?.[1] ?? '', r.fhv?.[0] ?? '', r.fhv?.[1] ?? '', r.fhSrc ?? ''].map(v => `"${String(v).replace(/"/g,'""')}"`).join(','));
+    const blob = new Blob([head + '\n' + lines.join('\n')], {type:'text/csv'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'corner_log.csv'; a.click();
+  };
+  $('#cpy').onclick = async () => {
+    const txt = ['date,home,away,tier,p_firsthalf,ft,fh'].concat(rows.map(r => [r.date, r.home, r.away, r.tier, r.p_1h, r.ft ? r.ft.join('-') : '', r.fhv ? r.fhv.join('-') : ''].join(','))).join('\n');
+    try { await navigator.clipboard.writeText(txt); $('#cpyMsg').textContent = 'Copied. Paste it into a note or spreadsheet.'; }
+    catch(e){ $('#cpyMsg').textContent = 'Copy was blocked here; use Download instead.'; }
+  };
+}
+
+async function renderCheck(){
+  const el = $('#check');
+  if (!S.model){ el.innerHTML = '<div class="empty">Model not loaded yet.</div>'; return; }
+  if (!S.ratings){ el.innerHTML = '<div class="empty">Loading team ratings…</div>'; S.ratings = await load('ratings') || {}; }
+  const L = S.model.leagues, ctry = d => /^(SP|SC)/.test(d) ? d.slice(0,2) : d[0];
+  if (el.dataset.ready) return; el.dataset.ready = 1;
+  el.innerHTML = `<div class="card"><h2>Rate any home favourite</h2>
+    <p class="small">For a match the daily file has missed. Pick the league and teams, type the three match odds.</p>
+    <label>League</label><select id="cL">${Object.entries(L).map(([k,v]) => `<option value="${k}">${esc(v)}</option>`).join('')}</select>
+    <label>Home team</label><select id="cH"></select><label>Away team</label><select id="cA"></select>
+    <label>Match odds (home / draw / away)</label>
+    <div class="grid3"><input id="o1" inputmode="decimal" placeholder="1.25"><input id="o2" inputmode="decimal" placeholder="6.0"><input id="o3" inputmode="decimal" placeholder="11.0"></div>
+    <button class="btn" id="go">Rate this match</button><div id="out"></div></div>`;
+  const fill = () => {
+    const c = ctry($('#cL').value);
+    const lastOf = t => [S.ratings[t].H?.last, S.ratings[t].A?.last].filter(Boolean).sort().pop() || '';
+    const teams = Object.keys(S.ratings).filter(k => k.startsWith(c + '|'));
+    const newest = teams.map(lastOf).sort().pop() || '';
+    const cutoff = new Date(new Date(newest).getTime() - 200*864e5).toISOString().slice(0,10);
+    const recent = teams.filter(t => lastOf(t) >= cutoff);
+    const opts = (recent.length ? recent : teams).sort().map(t => `<option value="${esc(t)}">${esc(t.split('|')[1])}</option>`).join('');
+    $('#cH').innerHTML = opts; $('#cA').innerHTML = opts;
+  };
+  $('#cL').onchange = fill; fill();
+  $('#go').onclick = () => {
+    const o = ['#o1','#o2','#o3'].map(s => parseFloat($(s).value.replace(',', '.')));
+    if (o.some(x => !(x > 1))) { $('#out').innerHTML = '<p class="warn">Enter all three odds.</p>'; return; }
+    const r = rate($('#cL').value, $('#cH').value, $('#cA').value, o);
+    const fac = S.picks?.meta?.fh_factor ?? 0.84, p1 = r.p * fac, t = o[0] <= 1.40 ? tierOf(r.p) : '-';
+    $('#out').innerHTML = `<div class="row" style="margin-top:14px">${tierBox(t)}<div class="grow"><div class="teams">${pct(r.p)} full-time · ${pct(p1)} first half</div>
+      <div class="meta">Min first-half odds ${(1/p1).toFixed(2)}${o[0] > 1.40 ? ' · above 1.40, outside your rule' : t === '-' ? ' · below 80%: no bet' : ''}${r.thin ? ' · thin team history' : ''}</div></div></div>`;
+  };
+}
+function tierOf(p){ const T = S.picks?.meta?.tiers || {A:.88,B:.85,C:.8}; return p >= T.A ? 'A' : p >= T.B ? 'B' : p >= T.C ? 'C' : '-'; }
+function rate(div, hk, ak, o){
+  const M = S.model.model, R = S.ratings, h = R[hk] || {}, a = R[ak] || {};
+  const s = 1/o[0] + 1/o[1] + 1/o[2], pH = (1/o[0]) / s;
+  const v = {lp: Math.log(pH/(1-pH)),
+    h_v_cd: h.H?.cd, h_v_cw: h.H?.cw, h_v_cf: h.H?.cf, h_v_ca: h.H?.ca,
+    a_v_cd: a.A?.cd, a_v_cf: a.A?.cf, a_v_ca: a.A?.ca,
+    h_o_cd: h.O?.cd, a_o_cd: a.O?.cd, h_o_sd: h.O?.sd, a_o_sd: a.O?.sd};
+  let z = M.intercept;
+  M.features.forEach((f, i) => {
+    let x = f.startsWith('L_') ? (f === 'L_' + div ? 1 : 0) : (v[f] ?? M.median[f]);
+    z += M.coef[i] * (x - M.mean[i]) / M.scale[i];
+  });
+  return {p: 1/(1+Math.exp(-z)), thin: (h.H?.n ?? 0) < 5 || (a.A?.n ?? 0) < 5};
+}
+
+function renderAbout(){
+  const b = S.model?.backtest, m = S.picks?.meta;
+  $('#about').innerHTML = `<div class="card"><h2>What the model does</h2>
+  <p>For every home team priced ${m?.pick_max_odds ?? 1.40} or shorter, it estimates the chance they take more corners than the away team. It uses three inputs: the match odds (margin removed), the league, and both teams' recent corner and shot form (home side at home, away side away).</p>
+  <p>The first-half chance is the full-time chance × ${m?.fh_factor ?? 0.84}. That factor starts as an estimate and is recalibrated automatically as real first-half results come in.</p>
+  <p><b>Tiers:</b> A ≥ 88%, B 85–88%, C 80–85% full-time. Below 80% is rejected even at a short price.</p></div>
+  ${b ? `<div class="card"><h2>Test on unseen seasons (${b.test_from} onwards)</h2>
+  <table><tr><th>Tier</th><th class="r">Matches</th><th class="r">Model said</th><th class="r">Actually won</th></tr>
+  ${b.tiers.map(t => `<tr><td>${t.tier === '-' ? 'Rejected' : t.tier}</td><td class="r">${t.n}</td><td class="r">${pct(t.predicted)}</td><td class="r">${pct(t.won)}</td></tr>`).join('')}</table>
+  <p class="small">Full-time corners, home favourites at 1.40 or shorter. Trained on ${b.train_matches} earlier matches.</p></div>` : ''}
+  <div class="card"><h2>Limits</h2><p class="small">Full-time history is real; first-half figures are estimates until enough first-half results are logged. Winning most bets is not the same as profit: only bet when the bookmaker's first-half price is above the "min 1H odds". Data: Football-Data.co.uk${m?.totalcorner ? ' and TotalCorner' : ''}.</p></div>`;
+}
+
+(async () => {
+  S.manual = store.get('manualFH', {});
+  [S.picks, S.history, S.model] = await Promise.all([load('picks'), load('history'), load('model')]);
+  S.history = S.history || [];
+  renderPicks(); renderRecord(); renderAbout();
+})();
+</script>
+</body>
+</html>
