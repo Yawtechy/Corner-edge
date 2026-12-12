@@ -1,0 +1,38 @@
+name: Daily picks
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+    - cron: "17 15 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-picks
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Download data, train, score
+        env:
+          TOTALCORNER_TOKEN: ${{ secrets.TOTALCORNER_TOKEN }}
+        run: python -m pipeline.run
+      - name: Save results to the repository
+        run: |
+          git config user.name "corner-bot"
+          git config user.email "corner-bot@users.noreply.github.com"
+          git add docs/data data
+          git diff --cached --quiet || git commit -m "Daily update $(date -u +'%Y-%m-%d %H:%M')"
+          git push
