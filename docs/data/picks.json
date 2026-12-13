@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "generated": "2026-12-13 08:49 UTC",
+  "fh_factor": 0.84,
+  "fh_results_used": 0,
+  "fh_observed_rate": null,
+  "totalcorner": false,
+  "training_matches": 14132,
+  "latest_result": "2026-12-09",
+  "pick_max_odds": 1.4,
+  "tiers": {
+   "A": 0.88,
+   "B": 0.85,
+   "C": 0.8
+  }
+ },
+ "picks": [
+  {
+   "key": "N1|2026-12-13|PSV Eindhoven|Telstar",
+   "div": "N1",
+   "league": "Netherlands Eredivisie",
+   "date": "2026-12-13",
+   "time": "11:15",
+   "home": "PSV Eindhoven",
+   "away": "Telstar",
+   "odds": [
+    1.11,
+    9.44,
+    15.94
+   ],
+   "p_ft": 0.879,
+   "p_1h": 0.739,
+   "fair_1h": 1.35,
+   "tier": "B",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 3.0,
+   "away_form": -4.1
+  },
+  {
+   "key": "SP1|2026-12-13|Ath Madrid|Valencia",
+   "div": "SP1",
+   "league": "Spain La Liga",
+   "date": "2026-12-13",
+   "time": "13:00",
+   "home": "Ath Madrid",
+   "away": "Valencia",
+   "odds": [
+    1.31,
+    5.23,
+    8.92
+   ],
+   "p_ft": 0.782,
+   "p_1h": 0.657,
+   "fair_1h": 1.52,
+   "tier": "-",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 3.1,
+   "away_form": -2.4
+  },
+  {
+   "key": "I1|2026-12-13|Inter|Torino",
+   "div": "I1",
+   "league": "Italy Serie A",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "home": "Inter",
+   "away": "Torino",
+   "odds": [
+    1.23,
+    6.56,
+    10.11
+   ],
+   "p_ft": 0.832,
+   "p_1h": 0.699,
+   "fair_1h": 1.43,
+   "tier": "C",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 2.7,
+   "away_form": -1.4
+  },
+  {
+   "key": "B1|2026-12-13|Club Brugge|Westerlo",
+   "div": "B1",
+   "league": "Belgium Pro League",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "home": "Club Brugge",
+   "away": "Westerlo",
+   "odds": [
+    1.19,
+    7.37,
+    9.77
+   ],
+   "p_ft": 0.867,
+   "p_1h": 0.729,
+   "fair_1h": 1.37,
+   "tier": "B",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 4.0,
+   "away_form": -0.6
+  },
+  {
+   "key": "G1|2026-12-13|AEK|Volos NFC",
+   "div": "G1",
+   "league": "Greece Super League",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "home": "AEK",
+   "away": "Volos NFC",
+   "odds": [
+    1.11,
+    8.0,
+    15.57
+   ],
+   "p_ft": 0.899,
+   "p_1h": 0.756,
+   "fair_1h": 1.32,
+   "tier": "A",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 2.9,
+   "away_form": -2.3
+  },
+  {
+   "key": "I2|2026-12-13|Modena|Catanzaro",
+   "div": "I2",
+   "league": "Italy Serie B",
+   "date": "2026-12-13",
+   "time": "18:30",
+   "home": "Modena",
+   "away": "Catanzaro",
+   "odds": [
+    1.46,
+    4.22,
+    5.88
+   ],
+   "p_ft": 0.667,
+   "p_1h": 0.56,
+   "fair_1h": 1.78,
+   "tier": "-",
+   "near_miss": true,
+   "history_ok": true,
+   "home_form": 3.0,
+   "away_form": 0.3
+  },
+  {
+   "key": "N1|2026-12-13|Ajax|Cambuur",
+   "div": "N1",
+   "league": "Netherlands Eredivisie",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "home": "Ajax",
+   "away": "Cambuur",
+   "odds": [
+    1.34,
+    5.62,
+    6.63
+   ],
+   "p_ft": 0.781,
+   "p_1h": 0.656,
+   "fair_1h": 1.52,
+   "tier": "-",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 3.0,
+   "away_form": -2.0
+  },
+  {
+   "key": "SP1|2026-12-13|Real Madrid|Osasuna",
+   "div": "SP1",
+   "league": "Spain La Liga",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "home": "Real Madrid",
+   "away": "Osasuna",
+   "odds": [
+    1.12,
+    9.04,
+    16.13
+   ],
+   "p_ft": 0.871,
+   "p_1h": 0.732,
+   "fair_1h": 1.37,
+   "tier": "B",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 4.4,
+   "away_form": -3.6
+  },
+  {
+   "key": "P1|2026-12-13|Porto|Estrela",
+   "div": "P1",
+   "league": "Portugal Liga",
+   "date": "2026-12-13",
+   "time": "20:30",
+   "home": "Porto",
+   "away": "Estrela",
+   "odds": [
+    1.14,
+    7.54,
+    15.44
+   ],
+   "p_ft": 0.888,
+   "p_1h": 0.746,
+   "fair_1h": 1.34,
+   "tier": "A",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 3.1,
+   "away_form": -1.7
+  },
+  {
+   "key": "I1|2026-12-14|Juventus|Monza",
+   "div": "I1",
+   "league": "Italy Serie A",
+   "date": "2026-12-14",
+   "time": "19:45",
+   "home": "Juventus",
+   "away": "Monza",
+   "odds": [
+    1.41,
+    4.73,
+    7.09
+   ],
+   "p_ft": 0.773,
+   "p_1h": 0.649,
+   "fair_1h": 1.54,
+   "tier": "-",
+   "near_miss": true,
+   "history_ok": true,
+   "home_form": 4.8,
+   "away_form": 0.2
+  },
+  {
+   "key": "P1|2026-12-14|Benfica|Sp Braga",
+   "div": "P1",
+   "league": "Portugal Liga",
+   "date": "2026-12-14",
+   "time": "20:15",
+   "home": "Benfica",
+   "away": "Sp Braga",
+   "odds": [
+    1.44,
+    4.48,
+    6.17
+   ],
+   "p_ft": 0.734,
+   "p_1h": 0.616,
+   "fair_1h": 1.62,
+   "tier": "-",
+   "near_miss": true,
+   "history_ok": true,
+   "home_form": 6.5,
+   "away_form": 3.2
+  }
+ ]
+}
