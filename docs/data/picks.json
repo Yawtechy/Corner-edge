@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated": "2026-12-14 05:45 UTC",
+  "generated": "2026-12-15 01:44 UTC",
   "fh_factor": 0.84,
   "fh_results_used": 0,
   "fh_observed_rate": null,
   "totalcorner": false,
-  "training_matches": 14132,
-  "latest_result": "2026-12-09",
+  "training_matches": 14182,
+  "latest_result": "2026-12-14",
   "pick_max_odds": 1.4,
   "tiers": {
    "A": 0.88,
@@ -14,50 +14,5 @@
    "C": 0.8
   }
  },
- "picks": [
-  {
-   "key": "I1|2026-12-14|Juventus|Monza",
-   "div": "I1",
-   "league": "Italy Serie A",
-   "date": "2026-12-14",
-   "time": "19:45",
-   "home": "Juventus",
-   "away": "Monza",
-   "odds": [
-    1.41,
-    4.73,
-    7.09
-   ],
-   "p_ft": 0.773,
-   "p_1h": 0.649,
-   "fair_1h": 1.54,
-   "tier": "-",
-   "near_miss": true,
-   "history_ok": true,
-   "home_form": 4.8,
-   "away_form": 0.2
-  },
-  {
-   "key": "P1|2026-12-14|Benfica|Sp Braga",
-   "div": "P1",
-   "league": "Portugal Liga",
-   "date": "2026-12-14",
-   "time": "20:15",
-   "home": "Benfica",
-   "away": "Sp Braga",
-   "odds": [
-    1.44,
-    4.48,
-    6.17
-   ],
-   "p_ft": 0.734,
-   "p_1h": 0.616,
-   "fair_1h": 1.62,
-   "tier": "-",
-   "near_miss": true,
-   "history_ok": true,
-   "home_form": 6.5,
-   "away_form": 3.2
-  }
- ]
+ "picks": []
 }
