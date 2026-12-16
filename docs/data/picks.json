@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated": "2026-12-16 17:15 UTC",
+  "generated": "2026-12-16 22:41 UTC",
   "fh_factor": 0.84,
   "fh_results_used": 0,
   "fh_observed_rate": null,
   "totalcorner": false,
-  "training_matches": 14182,
-  "latest_result": "2026-12-14",
+  "training_matches": 14183,
+  "latest_result": "2026-12-16",
   "pick_max_odds": 1.4,
   "tiers": {
    "A": 0.88,
