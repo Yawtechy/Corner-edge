@@ -1,5 +1,131 @@
 [
  {
+  "key": "B1|2026-12-20|St Truiden|Kortrijk",
+  "div": "B1",
+  "league": "Belgium Pro League",
+  "date": "2026-12-20",
+  "time": "15:00",
+  "home": "St Truiden",
+  "away": "Kortrijk",
+  "odds": [
+   1.39,
+   4.93,
+   6.29
+  ],
+  "p_ft": 0.815,
+  "p_1h": 0.685,
+  "fair_1h": 1.46,
+  "tier": "C"
+ },
+ {
+  "key": "G1|2026-12-20|Panathinaikos|Iraklis",
+  "div": "G1",
+  "league": "Greece Super League",
+  "date": "2026-12-20",
+  "time": "15:30",
+  "home": "Panathinaikos",
+  "away": "Iraklis",
+  "odds": [
+   1.14,
+   7.05,
+   13.13
+  ],
+  "p_ft": 0.884,
+  "p_1h": 0.743,
+  "fair_1h": 1.35,
+  "tier": "A"
+ },
+ {
+  "key": "N1|2026-12-20|PSV Eindhoven|Zwolle",
+  "div": "N1",
+  "league": "Netherlands Eredivisie",
+  "date": "2026-12-20",
+  "time": "19:00",
+  "home": "PSV Eindhoven",
+  "away": "Zwolle",
+  "odds": [
+   1.12,
+   9.09,
+   14.22
+  ],
+  "p_ft": 0.866,
+  "p_1h": 0.728,
+  "fair_1h": 1.37,
+  "tier": "B"
+ },
+ {
+  "key": "G1|2026-12-20|Olympiakos|Panetolikos",
+  "div": "G1",
+  "league": "Greece Super League",
+  "date": "2026-12-20",
+  "time": "15:00",
+  "home": "Olympiakos",
+  "away": "Panetolikos",
+  "odds": [
+   1.08,
+   8.81,
+   19.66
+  ],
+  "p_ft": 0.907,
+  "p_1h": 0.762,
+  "fair_1h": 1.31,
+  "tier": "A"
+ },
+ {
+  "key": "E0|2026-12-19|Man City|Hull",
+  "div": "E0",
+  "league": "England Premier League",
+  "date": "2026-12-19",
+  "time": "15:00",
+  "home": "Man City",
+  "away": "Hull",
+  "odds": [
+   1.24,
+   6.47,
+   9.55
+  ],
+  "p_ft": 0.826,
+  "p_1h": 0.694,
+  "fair_1h": 1.44,
+  "tier": "C"
+ },
+ {
+  "key": "T1|2026-12-19|Galatasaray|Alanyaspor",
+  "div": "T1",
+  "league": "Turkey Super Lig",
+  "date": "2026-12-19",
+  "time": "16:00",
+  "home": "Galatasaray",
+  "away": "Alanyaspor",
+  "odds": [
+   1.18,
+   6.83,
+   11.09
+  ],
+  "p_ft": 0.822,
+  "p_1h": 0.69,
+  "fair_1h": 1.45,
+  "tier": "C"
+ },
+ {
+  "key": "SP1|2026-12-19|Barcelona|Sociedad",
+  "div": "SP1",
+  "league": "Spain La Liga",
+  "date": "2026-12-19",
+  "time": "20:00",
+  "home": "Barcelona",
+  "away": "Sociedad",
+  "odds": [
+   1.12,
+   9.94,
+   14.41
+  ],
+  "p_ft": 0.816,
+  "p_1h": 0.685,
+  "fair_1h": 1.46,
+  "tier": "C"
+ },
+ {
   "key": "SP1|2026-12-13|Real Madrid|Osasuna",
   "div": "SP1",
   "league": "Spain La Liga",
