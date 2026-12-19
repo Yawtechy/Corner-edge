@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated": "2026-12-18 19:50 UTC",
+  "generated": "2026-12-19 12:07 UTC",
   "fh_factor": 0.84,
   "fh_results_used": 0,
   "fh_observed_rate": null,
   "totalcorner": false,
-  "training_matches": 14183,
+  "training_matches": 14182,
   "latest_result": "2026-12-16",
   "pick_max_odds": 1.4,
   "tiers": {
@@ -15,28 +15,6 @@
   }
  },
  "picks": [
-  {
-   "key": "D1|2026-12-18|Bayern Munich|Werder Bremen",
-   "div": "D1",
-   "league": "Germany Bundesliga",
-   "date": "2026-12-18",
-   "time": "19:30",
-   "home": "Bayern Munich",
-   "away": "Werder Bremen",
-   "odds": [
-    1.32,
-    5.85,
-    7.28
-   ],
-   "p_ft": 0.798,
-   "p_1h": 0.671,
-   "fair_1h": 1.49,
-   "tier": "-",
-   "near_miss": false,
-   "history_ok": true,
-   "home_form": 5.1,
-   "away_form": -3.7
-  },
   {
    "key": "T1|2026-12-19|Konyaspor|Eyupspor",
    "div": "T1",
@@ -138,8 +116,8 @@
     4.99,
     7.33
    ],
-   "p_ft": 0.769,
-   "p_1h": 0.646,
+   "p_ft": 0.768,
+   "p_1h": 0.645,
    "fair_1h": 1.55,
    "tier": "-",
    "near_miss": false,
@@ -205,7 +183,7 @@
     14.41
    ],
    "p_ft": 0.816,
-   "p_1h": 0.685,
+   "p_1h": 0.686,
    "fair_1h": 1.46,
    "tier": "C",
    "near_miss": false,
@@ -314,7 +292,7 @@
     7.05,
     13.13
    ],
-   "p_ft": 0.884,
+   "p_ft": 0.885,
    "p_1h": 0.743,
    "fair_1h": 1.35,
    "tier": "A",
@@ -380,7 +358,7 @@
     5.28,
     7.09
    ],
-   "p_ft": 0.699,
+   "p_ft": 0.7,
    "p_1h": 0.588,
    "fair_1h": 1.7,
    "tier": "-",
