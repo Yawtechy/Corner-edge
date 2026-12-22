@@ -1,5 +1,23 @@
 [
  {
+  "key": "P1|2026-12-22|Sp Lisbon|Estoril",
+  "div": "P1",
+  "league": "Portugal Liga",
+  "date": "2026-12-22",
+  "time": "20:45",
+  "home": "Sp Lisbon",
+  "away": "Estoril",
+  "odds": [
+   1.17,
+   7.26,
+   12.41
+  ],
+  "p_ft": 0.866,
+  "p_1h": 0.727,
+  "fair_1h": 1.38,
+  "tier": "B"
+ },
+ {
   "key": "B1|2026-12-20|St Truiden|Kortrijk",
   "div": "B1",
   "league": "Belgium Pro League",
@@ -15,7 +33,12 @@
   "p_ft": 0.815,
   "p_1h": 0.685,
   "fair_1h": 1.46,
-  "tier": "C"
+  "tier": "C",
+  "ft": [
+   6,
+   5
+  ],
+  "score": "5-1"
  },
  {
   "key": "G1|2026-12-20|Panathinaikos|Iraklis",
@@ -33,7 +56,12 @@
   "p_ft": 0.885,
   "p_1h": 0.743,
   "fair_1h": 1.35,
-  "tier": "A"
+  "tier": "A",
+  "ft": [
+   8,
+   2
+  ],
+  "score": "3-1"
  },
  {
   "key": "N1|2026-12-20|PSV Eindhoven|Zwolle",
@@ -51,7 +79,12 @@
   "p_ft": 0.866,
   "p_1h": 0.728,
   "fair_1h": 1.37,
-  "tier": "B"
+  "tier": "B",
+  "ft": [
+   13,
+   1
+  ],
+  "score": "1-0"
  },
  {
   "key": "G1|2026-12-20|Olympiakos|Panetolikos",
@@ -69,7 +102,12 @@
   "p_ft": 0.907,
   "p_1h": 0.762,
   "fair_1h": 1.31,
-  "tier": "A"
+  "tier": "A",
+  "ft": [
+   16,
+   3
+  ],
+  "score": "4-0"
  },
  {
   "key": "E0|2026-12-19|Man City|Hull",
@@ -87,7 +125,12 @@
   "p_ft": 0.826,
   "p_1h": 0.694,
   "fair_1h": 1.44,
-  "tier": "C"
+  "tier": "C",
+  "ft": [
+   5,
+   4
+  ],
+  "score": "2-1"
  },
  {
   "key": "T1|2026-12-19|Galatasaray|Alanyaspor",
@@ -105,7 +148,12 @@
   "p_ft": 0.822,
   "p_1h": 0.69,
   "fair_1h": 1.45,
-  "tier": "C"
+  "tier": "C",
+  "ft": [
+   8,
+   6
+  ],
+  "score": "1-1"
  },
  {
   "key": "SP1|2026-12-19|Barcelona|Sociedad",
@@ -123,7 +171,12 @@
   "p_ft": 0.816,
   "p_1h": 0.686,
   "fair_1h": 1.46,
-  "tier": "C"
+  "tier": "C",
+  "ft": [
+   6,
+   4
+  ],
+  "score": "3-0"
  },
  {
   "key": "SP1|2026-12-13|Real Madrid|Osasuna",

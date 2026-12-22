@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated": "2026-12-21 22:41 UTC",
+  "generated": "2026-12-22 14:01 UTC",
   "fh_factor": 0.84,
   "fh_results_used": 0,
   "fh_observed_rate": null,
   "totalcorner": false,
-  "training_matches": 14182,
-  "latest_result": "2026-12-16",
+  "training_matches": 14216,
+  "latest_result": "2026-12-21",
   "pick_max_odds": 1.4,
   "tiers": {
    "A": 0.88,
@@ -16,25 +16,47 @@
  },
  "picks": [
   {
-   "key": "T1|2026-12-21|Trabzonspor|Kocaelispor",
-   "div": "T1",
-   "league": "Turkey Super Lig",
-   "date": "2026-12-21",
-   "time": "17:00",
-   "home": "Trabzonspor",
-   "away": "Kocaelispor",
+   "key": "P1|2026-12-22|Sp Braga|Academico Viseu",
+   "div": "P1",
+   "league": "Portugal Liga",
+   "date": "2026-12-22",
+   "time": "18:45",
+   "home": "Sp Braga",
+   "away": "Academico Viseu",
    "odds": [
     1.44,
-    4.49,
-    5.89
+    4.5,
+    6.46
    ],
-   "p_ft": 0.697,
-   "p_1h": 0.585,
-   "fair_1h": 1.71,
+   "p_ft": 0.79,
+   "p_1h": 0.663,
+   "fair_1h": 1.51,
    "tier": "-",
    "near_miss": true,
    "history_ok": true,
-   "home_form": 1.1,
+   "home_form": 3.0,
+   "away_form": -3.9
+  },
+  {
+   "key": "P1|2026-12-22|Sp Lisbon|Estoril",
+   "div": "P1",
+   "league": "Portugal Liga",
+   "date": "2026-12-22",
+   "time": "20:45",
+   "home": "Sp Lisbon",
+   "away": "Estoril",
+   "odds": [
+    1.17,
+    7.26,
+    12.41
+   ],
+   "p_ft": 0.866,
+   "p_1h": 0.727,
+   "fair_1h": 1.38,
+   "tier": "B",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 3.8,
    "away_form": -1.6
   }
  ]
