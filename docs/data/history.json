@@ -1,5 +1,59 @@
 [
  {
+  "key": "P1|2026-12-28|Porto|Nacional",
+  "div": "P1",
+  "league": "Portugal Liga",
+  "date": "2026-12-28",
+  "time": "20:45",
+  "home": "Porto",
+  "away": "Nacional",
+  "odds": [
+   1.09,
+   9.53,
+   20.22
+  ],
+  "p_ft": 0.908,
+  "p_1h": 0.763,
+  "fair_1h": 1.31,
+  "tier": "A"
+ },
+ {
+  "key": "E2|2026-12-26|Luton|Bromley",
+  "div": "E2",
+  "league": "England League One",
+  "date": "2026-12-26",
+  "time": "15:00",
+  "home": "Luton",
+  "away": "Bromley",
+  "odds": [
+   1.23,
+   6.25,
+   9.73
+  ],
+  "p_ft": 0.804,
+  "p_1h": 0.676,
+  "fair_1h": 1.48,
+  "tier": "C"
+ },
+ {
+  "key": "SC0|2026-12-26|Celtic|Motherwell",
+  "div": "SC0",
+  "league": "Scotland Premiership",
+  "date": "2026-12-26",
+  "time": "15:00",
+  "home": "Celtic",
+  "away": "Motherwell",
+  "odds": [
+   1.19,
+   7.15,
+   10.8
+  ],
+  "p_ft": 0.871,
+  "p_1h": 0.731,
+  "fair_1h": 1.37,
+  "tier": "B"
+ },
+ {
   "key": "P1|2026-12-22|Sp Lisbon|Estoril",
   "div": "P1",
   "league": "Portugal Liga",
