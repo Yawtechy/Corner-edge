@@ -15,7 +15,12 @@
   "p_ft": 0.866,
   "p_1h": 0.727,
   "fair_1h": 1.38,
-  "tier": "B"
+  "tier": "B",
+  "ft": [
+   6,
+   5
+  ],
+  "score": "3-1"
  },
  {
   "key": "B1|2026-12-20|St Truiden|Kortrijk",
