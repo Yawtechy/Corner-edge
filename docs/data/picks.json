@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-26 19:28 UTC",
+  "generated": "2026-12-27 13:16 UTC",
   "fh_factor": 0.84,
   "fh_results_used": 0,
   "fh_observed_rate": null,
@@ -15,116 +15,6 @@
   }
  },
  "picks": [
-  {
-   "key": "B1|2026-12-26|Club Brugge|Charleroi",
-   "div": "B1",
-   "league": "Belgium Pro League",
-   "date": "2026-12-26",
-   "time": "12:30",
-   "home": "Club Brugge",
-   "away": "Charleroi",
-   "odds": [
-    1.37,
-    5.11,
-    6.32
-   ],
-   "p_ft": 0.796,
-   "p_1h": 0.669,
-   "fair_1h": 1.5,
-   "tier": "-",
-   "near_miss": false,
-   "history_ok": true,
-   "home_form": 4.2,
-   "away_form": 0.5
-  },
-  {
-   "key": "E2|2026-12-26|Huddersfield|Blackpool",
-   "div": "E2",
-   "league": "England League One",
-   "date": "2026-12-26",
-   "time": "15:00",
-   "home": "Huddersfield",
-   "away": "Blackpool",
-   "odds": [
-    1.34,
-    5.09,
-    7.31
-   ],
-   "p_ft": 0.734,
-   "p_1h": 0.616,
-   "fair_1h": 1.62,
-   "tier": "-",
-   "near_miss": false,
-   "history_ok": true,
-   "home_form": 2.4,
-   "away_form": -1.1
-  },
-  {
-   "key": "E2|2026-12-26|Luton|Bromley",
-   "div": "E2",
-   "league": "England League One",
-   "date": "2026-12-26",
-   "time": "15:00",
-   "home": "Luton",
-   "away": "Bromley",
-   "odds": [
-    1.23,
-    6.25,
-    9.73
-   ],
-   "p_ft": 0.804,
-   "p_1h": 0.676,
-   "fair_1h": 1.48,
-   "tier": "C",
-   "near_miss": false,
-   "history_ok": true,
-   "home_form": 1.9,
-   "away_form": -3.1
-  },
-  {
-   "key": "E2|2026-12-26|Leicester|AFC Wimbledon",
-   "div": "E2",
-   "league": "England League One",
-   "date": "2026-12-26",
-   "time": "15:00",
-   "home": "Leicester",
-   "away": "AFC Wimbledon",
-   "odds": [
-    1.28,
-    5.61,
-    8.59
-   ],
-   "p_ft": 0.758,
-   "p_1h": 0.637,
-   "fair_1h": 1.57,
-   "tier": "-",
-   "near_miss": false,
-   "history_ok": true,
-   "home_form": 1.5,
-   "away_form": -0.0
-  },
-  {
-   "key": "SC0|2026-12-26|Celtic|Motherwell",
-   "div": "SC0",
-   "league": "Scotland Premiership",
-   "date": "2026-12-26",
-   "time": "15:00",
-   "home": "Celtic",
-   "away": "Motherwell",
-   "odds": [
-    1.19,
-    7.15,
-    10.8
-   ],
-   "p_ft": 0.871,
-   "p_1h": 0.731,
-   "fair_1h": 1.37,
-   "tier": "B",
-   "near_miss": false,
-   "history_ok": true,
-   "home_form": 4.6,
-   "away_form": -0.1
-  },
   {
    "key": "I2|2026-12-27|Mantova|Padova",
    "div": "I2",
