@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-27 19:53 UTC",
+  "generated": "2026-12-28 16:39 UTC",
   "fh_factor": 0.84,
   "fh_results_used": 0,
   "fh_observed_rate": null,
@@ -15,50 +15,6 @@
   }
  },
  "picks": [
-  {
-   "key": "I2|2026-12-27|Mantova|Padova",
-   "div": "I2",
-   "league": "Italy Serie B",
-   "date": "2026-12-27",
-   "time": "14:00",
-   "home": "Mantova",
-   "away": "Padova",
-   "odds": [
-    1.47,
-    4.25,
-    5.67
-   ],
-   "p_ft": 0.708,
-   "p_1h": 0.595,
-   "fair_1h": 1.68,
-   "tier": "-",
-   "near_miss": true,
-   "history_ok": true,
-   "home_form": 0.5,
-   "away_form": -4.6
-  },
-  {
-   "key": "B1|2026-12-27|Genk|Lommel SK",
-   "div": "B1",
-   "league": "Belgium Pro League",
-   "date": "2026-12-27",
-   "time": "15:00",
-   "home": "Genk",
-   "away": "Lommel SK",
-   "odds": [
-    1.35,
-    5.11,
-    6.82
-   ],
-   "p_ft": 0.774,
-   "p_1h": 0.65,
-   "fair_1h": 1.54,
-   "tier": "-",
-   "near_miss": false,
-   "history_ok": true,
-   "home_form": 3.3,
-   "away_form": -3.5
-  },
   {
    "key": "P1|2026-12-28|Porto|Nacional",
    "div": "P1",
