@@ -1,5 +1,23 @@
 [
  {
+  "key": "SC0|2026-12-30|Rangers|Dundee",
+  "div": "SC0",
+  "league": "Scotland Premiership",
+  "date": "2026-12-30",
+  "time": "19:45",
+  "home": "Rangers",
+  "away": "Dundee",
+  "odds": [
+   1.13,
+   8.34,
+   14.75
+  ],
+  "p_ft": 0.905,
+  "p_1h": 0.76,
+  "fair_1h": 1.32,
+  "tier": "A"
+ },
+ {
   "key": "P1|2026-12-28|Porto|Nacional",
   "div": "P1",
   "league": "Portugal Liga",
