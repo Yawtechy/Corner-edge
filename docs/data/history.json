@@ -15,7 +15,12 @@
   "p_ft": 0.908,
   "p_1h": 0.763,
   "fair_1h": 1.31,
-  "tier": "A"
+  "tier": "A",
+  "ft": [
+   8,
+   2
+  ],
+  "score": "3-1"
  },
  {
   "key": "E2|2026-12-26|Luton|Bromley",
@@ -33,7 +38,12 @@
   "p_ft": 0.804,
   "p_1h": 0.676,
   "fair_1h": 1.48,
-  "tier": "C"
+  "tier": "C",
+  "ft": [
+   5,
+   5
+  ],
+  "score": "5-0"
  },
  {
   "key": "SC0|2026-12-26|Celtic|Motherwell",
@@ -51,7 +61,12 @@
   "p_ft": 0.871,
   "p_1h": 0.731,
   "fair_1h": 1.37,
-  "tier": "B"
+  "tier": "B",
+  "ft": [
+   7,
+   4
+  ],
+  "score": "1-1"
  },
  {
   "key": "P1|2026-12-22|Sp Lisbon|Estoril",
