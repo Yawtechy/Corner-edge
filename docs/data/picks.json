@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-29 21:52 UTC",
+  "generated": "2026-12-30 14:20 UTC",
   "fh_factor": 0.84,
   "fh_results_used": 0,
   "fh_observed_rate": null,
@@ -15,50 +15,6 @@
   }
  },
  "picks": [
-  {
-   "key": "E1|2026-12-29|West Brom|Preston",
-   "div": "E1",
-   "league": "England Championship",
-   "date": "2026-12-29",
-   "time": "19:45",
-   "home": "West Brom",
-   "away": "Preston",
-   "odds": [
-    1.43,
-    4.55,
-    6.79
-   ],
-   "p_ft": 0.764,
-   "p_1h": 0.642,
-   "fair_1h": 1.56,
-   "tier": "-",
-   "near_miss": true,
-   "history_ok": true,
-   "home_form": 1.9,
-   "away_form": -2.9
-  },
-  {
-   "key": "E1|2026-12-29|Middlesbrough|Bolton",
-   "div": "E1",
-   "league": "England Championship",
-   "date": "2026-12-29",
-   "time": "19:45",
-   "home": "Middlesbrough",
-   "away": "Bolton",
-   "odds": [
-    1.39,
-    5.06,
-    6.68
-   ],
-   "p_ft": 0.745,
-   "p_1h": 0.626,
-   "fair_1h": 1.6,
-   "tier": "-",
-   "near_miss": false,
-   "history_ok": true,
-   "home_form": 3.3,
-   "away_form": -1.1
-  },
   {
    "key": "SC0|2026-12-30|Rangers|Dundee",
    "div": "SC0",
