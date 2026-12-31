@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-31 14:32 UTC",
+  "generated": "2026-12-31 21:27 UTC",
   "fh_factor": 0.84,
   "fh_results_used": 0,
   "fh_observed_rate": null,
@@ -14,5 +14,270 @@
    "C": 0.8
   }
  },
- "picks": []
+ "picks": [
+  {
+   "key": "E1|2027-01-01|Middlesbrough|Preston",
+   "div": "E1",
+   "league": "England Championship",
+   "date": "2027-01-01",
+   "time": "15:00",
+   "home": "Middlesbrough",
+   "away": "Preston",
+   "odds": [
+    1.29,
+    5.7,
+    8.92
+   ],
+   "p_ft": 0.778,
+   "p_1h": 0.653,
+   "fair_1h": 1.53,
+   "tier": "-",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 2.6,
+   "away_form": -2.6
+  },
+  {
+   "key": "SC0|2027-01-02|Hearts|Kilmarnock",
+   "div": "SC0",
+   "league": "Scotland Premiership",
+   "date": "2027-01-02",
+   "time": "15:00",
+   "home": "Hearts",
+   "away": "Kilmarnock",
+   "odds": [
+    1.33,
+    5.39,
+    7.25
+   ],
+   "p_ft": 0.814,
+   "p_1h": 0.684,
+   "fair_1h": 1.46,
+   "tier": "C",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 1.1,
+   "away_form": -2.6
+  },
+  {
+   "key": "E0|2027-01-02|Liverpool|Coventry",
+   "div": "E0",
+   "league": "England Premier League",
+   "date": "2027-01-02",
+   "time": "15:00",
+   "home": "Liverpool",
+   "away": "Coventry",
+   "odds": [
+    1.22,
+    6.6,
+    10.23
+   ],
+   "p_ft": 0.838,
+   "p_1h": 0.704,
+   "fair_1h": 1.42,
+   "tier": "C",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 3.6,
+   "away_form": -2.6
+  },
+  {
+   "key": "E0|2027-01-02|Arsenal|Ipswich",
+   "div": "E0",
+   "league": "England Premier League",
+   "date": "2027-01-02",
+   "time": "15:00",
+   "home": "Arsenal",
+   "away": "Ipswich",
+   "odds": [
+    1.16,
+    7.61,
+    14.19
+   ],
+   "p_ft": 0.85,
+   "p_1h": 0.714,
+   "fair_1h": 1.4,
+   "tier": "C",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 1.8,
+   "away_form": -1.9
+  },
+  {
+   "key": "E2|2027-01-02|Stockport|Burton",
+   "div": "E2",
+   "league": "England League One",
+   "date": "2027-01-02",
+   "time": "15:00",
+   "home": "Stockport",
+   "away": "Burton",
+   "odds": [
+    1.25,
+    5.88,
+    9.39
+   ],
+   "p_ft": 0.785,
+   "p_1h": 0.659,
+   "fair_1h": 1.52,
+   "tier": "-",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 3.1,
+   "away_form": -0.5
+  },
+  {
+   "key": "I1|2027-01-02|Roma|Frosinone",
+   "div": "I1",
+   "league": "Italy Serie A",
+   "date": "2027-01-02",
+   "time": "17:00",
+   "home": "Roma",
+   "away": "Frosinone",
+   "odds": [
+    1.43,
+    5.31,
+    5.57
+   ],
+   "p_ft": 0.707,
+   "p_1h": 0.594,
+   "fair_1h": 1.68,
+   "tier": "-",
+   "near_miss": true,
+   "history_ok": true,
+   "home_form": 3.5,
+   "away_form": 2.4
+  },
+  {
+   "key": "F1|2027-01-02|Toulouse|Angers",
+   "div": "F1",
+   "league": "France Ligue 1",
+   "date": "2027-01-02",
+   "time": "20:00",
+   "home": "Toulouse",
+   "away": "Angers",
+   "odds": [
+    1.46,
+    4.44,
+    6.17
+   ],
+   "p_ft": 0.68,
+   "p_1h": 0.571,
+   "fair_1h": 1.75,
+   "tier": "-",
+   "near_miss": true,
+   "history_ok": true,
+   "home_form": -0.1,
+   "away_form": -2.8
+  },
+  {
+   "key": "P1|2027-01-02|Sp Lisbon|Santa Clara",
+   "div": "P1",
+   "league": "Portugal Liga",
+   "date": "2027-01-02",
+   "time": "20:30",
+   "home": "Sp Lisbon",
+   "away": "Santa Clara",
+   "odds": [
+    1.32,
+    5.01,
+    8.31
+   ],
+   "p_ft": 0.783,
+   "p_1h": 0.658,
+   "fair_1h": 1.52,
+   "tier": "-",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 3.3,
+   "away_form": -0.2
+  },
+  {
+   "key": "I1|2027-01-03|Inter|Sassuolo",
+   "div": "I1",
+   "league": "Italy Serie A",
+   "date": "2027-01-03",
+   "time": "11:30",
+   "home": "Inter",
+   "away": "Sassuolo",
+   "odds": [
+    1.22,
+    6.79,
+    10.45
+   ],
+   "p_ft": 0.817,
+   "p_1h": 0.686,
+   "fair_1h": 1.46,
+   "tier": "C",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 2.8,
+   "away_form": -2.9
+  },
+  {
+   "key": "I1|2027-01-03|Como|Lecce",
+   "div": "I1",
+   "league": "Italy Serie A",
+   "date": "2027-01-03",
+   "time": "14:00",
+   "home": "Como",
+   "away": "Lecce",
+   "odds": [
+    1.25,
+    6.1,
+    10.03
+   ],
+   "p_ft": 0.806,
+   "p_1h": 0.677,
+   "fair_1h": 1.48,
+   "tier": "C",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 4.5,
+   "away_form": -3.0
+  },
+  {
+   "key": "SP1|2027-01-03|Real Madrid|Getafe",
+   "div": "SP1",
+   "league": "Spain La Liga",
+   "date": "2027-01-03",
+   "time": "15:15",
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "odds": [
+    1.08,
+    11.25,
+    20.44
+   ],
+   "p_ft": 0.893,
+   "p_1h": 0.75,
+   "fair_1h": 1.33,
+   "tier": "A",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 5.3,
+   "away_form": -2.6
+  },
+  {
+   "key": "F1|2027-01-03|Paris FC|Le Havre",
+   "div": "F1",
+   "league": "France Ligue 1",
+   "date": "2027-01-03",
+   "time": "16:15",
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "odds": [
+    1.33,
+    5.22,
+    8.11
+   ],
+   "p_ft": 0.769,
+   "p_1h": 0.646,
+   "fair_1h": 1.55,
+   "tier": "-",
+   "near_miss": false,
+   "history_ok": true,
+   "home_form": 2.1,
+   "away_form": -2.7
+  }
+ ]
 }

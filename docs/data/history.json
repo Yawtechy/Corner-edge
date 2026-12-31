@@ -1,5 +1,113 @@
 [
  {
+  "key": "SP1|2027-01-03|Real Madrid|Getafe",
+  "div": "SP1",
+  "league": "Spain La Liga",
+  "date": "2027-01-03",
+  "time": "15:15",
+  "home": "Real Madrid",
+  "away": "Getafe",
+  "odds": [
+   1.08,
+   11.25,
+   20.44
+  ],
+  "p_ft": 0.893,
+  "p_1h": 0.75,
+  "fair_1h": 1.33,
+  "tier": "A"
+ },
+ {
+  "key": "I1|2027-01-03|Inter|Sassuolo",
+  "div": "I1",
+  "league": "Italy Serie A",
+  "date": "2027-01-03",
+  "time": "11:30",
+  "home": "Inter",
+  "away": "Sassuolo",
+  "odds": [
+   1.22,
+   6.79,
+   10.45
+  ],
+  "p_ft": 0.817,
+  "p_1h": 0.686,
+  "fair_1h": 1.46,
+  "tier": "C"
+ },
+ {
+  "key": "I1|2027-01-03|Como|Lecce",
+  "div": "I1",
+  "league": "Italy Serie A",
+  "date": "2027-01-03",
+  "time": "14:00",
+  "home": "Como",
+  "away": "Lecce",
+  "odds": [
+   1.25,
+   6.1,
+   10.03
+  ],
+  "p_ft": 0.806,
+  "p_1h": 0.677,
+  "fair_1h": 1.48,
+  "tier": "C"
+ },
+ {
+  "key": "E0|2027-01-02|Liverpool|Coventry",
+  "div": "E0",
+  "league": "England Premier League",
+  "date": "2027-01-02",
+  "time": "15:00",
+  "home": "Liverpool",
+  "away": "Coventry",
+  "odds": [
+   1.22,
+   6.6,
+   10.23
+  ],
+  "p_ft": 0.838,
+  "p_1h": 0.704,
+  "fair_1h": 1.42,
+  "tier": "C"
+ },
+ {
+  "key": "SC0|2027-01-02|Hearts|Kilmarnock",
+  "div": "SC0",
+  "league": "Scotland Premiership",
+  "date": "2027-01-02",
+  "time": "15:00",
+  "home": "Hearts",
+  "away": "Kilmarnock",
+  "odds": [
+   1.33,
+   5.39,
+   7.25
+  ],
+  "p_ft": 0.814,
+  "p_1h": 0.684,
+  "fair_1h": 1.46,
+  "tier": "C"
+ },
+ {
+  "key": "E0|2027-01-02|Arsenal|Ipswich",
+  "div": "E0",
+  "league": "England Premier League",
+  "date": "2027-01-02",
+  "time": "15:00",
+  "home": "Arsenal",
+  "away": "Ipswich",
+  "odds": [
+   1.16,
+   7.61,
+   14.19
+  ],
+  "p_ft": 0.85,
+  "p_1h": 0.714,
+  "fair_1h": 1.4,
+  "tier": "C"
+ },
+ {
   "key": "SC0|2026-12-30|Rangers|Dundee",
   "div": "SC0",
   "league": "Scotland Premiership",
